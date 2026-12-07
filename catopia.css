@@ -32,10 +32,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(248, 240, 231, 0.82);
   backdrop-filter: blur(12px);
-
-  border-bottom: 1px solid rgba(229, 212, 197, 0.8);
 }
 
 .navbar {
