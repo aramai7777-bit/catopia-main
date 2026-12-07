@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="catopia.css">
+    <link rel="stylesheet" href="">
+     <link rel="icon" href="cat_logo_transparent.png" type="image/x-icon">    
+    <title>Catopia</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img  class="logo" src="cat_logo_transparent.png" alt="img">
+            <H2>| CATOPIA</H2>
+  <ul class="nav-links">
+    <li><a href="catopia.html">Home</a></li>
+    <li><a href="#Breads">Cat Breads</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+    </header>
+    <main>
+       <form action="submit.php" method="post">
+            <h2 class="name">SIGN IN</h2>
+            <br> 
+            <label for="text" >Username:</label>
+            <input id="text" type="text" placeholder="Enter your name" required>
+        <BR>
+            
+            <label for="pass">Password:</label>
+            <input id="pass" type="password" placeholder="Enter your password">
+        <BR>
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="Enter your Gmail" required>
+         <BR>
+            <label for="birth">Birthday:</label>
+            <input id="birth" type="date"  required>
+           <BR>
+            <label for="gender"> Gender :</label>
+            <BR>
+                <br>
+            <input id="gender" type="radio" name="gender" value="male" required> Male
+            <input id="gender" type="radio" name="gender" value="female" required> Female
+            <input id="gender" type="radio" name="gender" value="other" required> Other 
+           <BR>
+            <label for="cat activity">Cat Activity:</label>
+            <br><BR>
+            <input id="cat activity" type="checkbox" name="cat activity" value="sleeping">Sleeping
+            <input id="cat activity" type="checkbox" name="cat activity" value="playing">Playing
+            <input id="cat activity" type="checkbox" name="cat activity" value="eating">Eating
+            <input id="cat activity" type="checkbox" name="cat activity" value="cudding">Cudding
+            <input id="cat activity" type="checkbox" name="cat activity" value="playing">Playing
+           <BR>
+        <label for="type">Type:</label>
+        <select id="type" name="type" required>
+            <option value="">Select your type</option>
+            <option value="maine coon">Maine Coon</option>
+            <option value="persian">Persian</option>
+            <option value="siamese">Siamese</option>
+            <option value="bengal">Bengal</option>
+            <option value="ragdoll">Ragdoll</option>
+            <option value="british ">British Shorthair</option>
+            <option value="scotitish">Scottish Fold</option>
+            <option value="sphynx">Sphynx</option>
+        </select>
+           <BR> 
+                <label for="photo">Upload Your Cat Photo:</label>
+                <input id="photo" type="file" name="photo" required>
+            <BR>
+                  <label for="textare">About yourself:</label>
+                    <textarea id="textare" name="textare" rows="4" cols="50" placeholder="Write about yourself..." required>
+                    </textarea>
+                <input type="submit" value="SEND">
+                <input type="reset" value="RESET">  
+        </form>
+
+        <!-- slide 2 -->
+           <section id="Breads">
+             <div class="title">
+                <h1> Cat Breeds </h1>
+                <P>Meet The Cats Of Catopia</P>
+             </div>
+             <div class="panel" >
+                <div class="grid">
+                    <article class="card">
+                        <img src="photo 1.jpeg" alt="Russion Blue Cat">
+                        <h2>Russian Blue</h2>
+                        <p>The Russian Blue is an elegant breed with a silvery-blue coat and bright green eyes</p>
+                        <div class="button">
+                            <a class="btn more" href="#">Read More</a>
+                            <a class="btn pay" href="#">Adoption</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="photo 2.jpeg" alt="Maine Coon">
+                        <h2>Maine Coon</h2>
+                        <p>The Maine Coon is a large, friendly breed with a thick, water-repellent coat and tufted ears.</p>
+                        <div class="button">
+                            <a class="btn more" href="#">Read More</a>
+                            <a class="btn pay" href="#">Adoption</a>
+                        </div>
+                        </article>  
+
+                    <article class="card">
+                    <img src="photo 3.jpeg" alt="Bengal">
+                    <h2>Bengal</h2>
+                    <p>The Bengal cat is a domesticated breed with a distinctive spotted coat and energetic personality.</p>
+                    <div class="button">
+                        <a class="btn more" href="#">Read More</a>
+                        <a class="btn pay" href="#">Adoption</a>
+                    </div>
+                    </article>
+
+                    <article class="card">
+                    <img src="photo 4.jpeg" alt="Ragdoll">
+                    <h2>Ragdoll</h2>
+                    <p>The Ragdoll is a large, docile breed with a semi-long, plush coat and striking blue eyes.</p>
+                    <div class="button">
+                        <a class="btn more" href="#">Read More</a>
+                        <a class="btn pay" href="#">Adoption</a>
+                    </div>
+                    </article>
+
+                    <article class="card">
+                    <img src="photo 5.jpeg" alt="Scottish Fold">
+                    <h2>Scottish Fold</h2>
+                    <p>The Scottish Fold is a unique breed with folded ears and a sturdy, muscular build.</p>
+                    <div class="button">
+                            <a class="btn more" href="#">Read More</a>
+                            <a class="btn pay" href="#">Adoption</a>
+                        </div>
+                    </article>
+ 
+                    <article class="card">
+                        <img src="photo 6.jpeg" alt="Turkish Angora">
+                        <h2>Turkish Angora</h2>
+                        <p>The Turkish Angora is a long-haired breed with a silky, luxurious coat and a friendly, elegant personality.</p>
+                        <div class="button">
+                            <a class="btn more" href="#">Read More</a>
+                            <a class="btn pay" href="#">Adoption</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="photo 7.jpeg" alt="Egyptian Mau">
+                        <h2>Egyptian Mau</h2>
+                        <p>The Egyptian Mau is an ancient breed with a distinctive spotted coat and a lively, independent personality.</p>
+                        <div class="button">
+                            <a class="btn more" href="#">Read More</a>
+                            <a class="btn pay" href="#">Adoption</a>
+                        </div>
+                    </article>
+  
+                     <article class="card">
+                        <img src="photo 8.jpeg" alt="Sphynx">
+                        <h2>Sphynx</h2>
+                        <p>The Sphynx is a unique breed with a hairless, wrinkled skin and a friendly, social personality.</p>
+                        <div class="button">
+                            <a class="btn more" href="#">Read More</a>
+                            <a class="btn pay" href="#">Adoption</a>
+                        </div>
+                     </article>
+                        <article class="card">
+                            <img src="photo 9.jpeg" alt="Persian Cat">
+                            <h2>Persian Cat</h2>
+                            <p>The Persian Cat is a long-haired breed with a sweet, docile personality and a distinctive flat face.</p>
+                            <div class="button">
+                                <a class="btn more" href="#">Read More</a>
+                                <a class="btn pay" href="#">Adoption</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <img src="photo 10.jpeg" alt="Siamese Cat  ">
+                            <h2>Siamese Cat</h2>    
+                            <p>The Siamese Cat is a short-haired breed with a sleek, elegant body and striking blue eyes.</p>
+                            <div class="button">
+                                <a class="btn more" href="#">Read More</a>
+                                <a class="btn pay" href="#">Adoption</a>
+                            </div>
+                        </article>
+                </div>
+             </div>
+
+           </section>
+               <section id="about">
+          <div class="glow"></div>
+
+  <div class="who">
+    <h1 class="who-solid">WHO WE</h1>
+    <div class="who-row">
+      <h1 class="who-outline">ARE</h1>
+      <span class="who-arrow">←</span>
+    </div>
+  </div>
+  <div class="about-info">
+    <div class="about-line"></div>
+        <p>
+      We are <strong>sudo</strong>, a team of 7 cat lovers, storytellers, and curious minds
+      passionate about celebrating every breed. We don't just show cats,
+      we build a community around them.
+    </p>
+  </div>
+
+  <div class="team">
+    <div class="member"><span class="num">01</span><span class="mname">Anas Mohamed Abdullah</span></div>
+    <div class="member"><span class="num">02</span><span class="mname">Yousef Hisham Zaki</span></div>
+    <div class="member"><span class="num">03</span><span class="mname">Hassan Ayman Hassan</span></div>
+    <div class="member"><span class="num">04</span><span class="mname">Hassan Ahmed Hassan</span></div>
+    <div class="member"><span class="num">05</span><span class="mname">Shahd Mohamed abd Elfatah</span></div>
+    <div class="member"><span class="num">06</span><span class="mname">Mohamed Mustafa ElSayed</span></div>
+    <div class="member"><span class="num">07</span><span class="mname">Mohamed Saad Soliman</span></div>
+  </div>
+         <div class="sep"></div>
+  <h2 class="sec-title">Technologies <span>We Used</span></h2>
+  <div class="tech">
+    <div class="tool"><img src="html5.png" alt="HTML5"><span>HTML5</span></div>
+    <div class="tool"><img src="css3.png" alt="CSS3"><span>CSS3</span></div>
+    <div class="tool"><img src="github.png" alt="GitHub"><span>GitHub</span></div>
+    <div class="tool"><img src="vscode.png" alt="VS Code"><span>VS Code</span></div>
+  </div>
+</section>
+</main>
+</body>
+</html>
