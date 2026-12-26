@@ -10,56 +10,46 @@ html {
 }
 
 body {
-  min-height: 100vh;
+  min-height:100vh;
   font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
   background-image:
-    linear-gradient(rgba(246, 239, 231, 0.55), rgba(246, 239, 231, 0.88)),
+    linear-gradient(rgba(246, 239, 231, 0.55), rgba(100, 88, 76, 0.88)),
     url("cat.jpeg");
-  background-size: cover;
+  background-size:cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-position: center;
-  background-color: var(--bg);
-}
-
-img {
-  display: block;
-  max-width: 100%;
 }
 
 header {
   position: sticky;
-  top: 0;
-  z-index: 50;
-  backdrop-filter: blur(12px);
-}
-
+  top:0;
+  z-index: 50;  
+  backdrop-filter: blur(30px);
+  }
 .navbar {
   width: min(1200px, calc(100% - 40px));
-  margin: 0 auto;
+  margin: 0  auto;
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;  
   padding: 14px 0;
   flex-wrap: wrap;
 }
-
 .logo {
   width: 74px;
   height: 74px;
 }
-
 .navbar h2 {
 font-size:35px;
   font-style: italic;
-  letter-spacing: 1px;
+  letter-spacing: 3px;
   margin-right: auto;
 }
 
 .nav-links {
   display: flex;
-  gap: 16px;
+  gap: 20px;
   list-style: none;
 }
 
@@ -70,19 +60,15 @@ font-size:35px;
   font-weight: bold;
   font-size: 25px;
   padding: 10px 14px;
-  border-radius: 999px;
+  border-radius: 1000px;
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
 .nav-links a:hover {
   color: #ffffff;
-  
   background:#553e21;
   transform: translateY(-1px);
 }
-
-
-
 .name{
   display: flex;
   font-size: 55px;
@@ -98,10 +84,9 @@ form {
   padding: 25px;
   color:#302f28;
   font-style: italic;
-  background: var(--surface);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  border-radius: 18px;
+  border: blur(60px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 40px;
   box-shadow:0 8px 16px rgba(0, 0, 0, 0.3) ;
 }
 
@@ -132,7 +117,6 @@ form textarea {
   background: rgba(241, 241, 241, 0.88);
   border: 1px solid rgb(157, 127, 77);
   border-radius: 14px;
-  outline: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
@@ -146,7 +130,7 @@ form textarea:hover {
 
 form textarea {
   resize: vertical;
-  min-height: 120px;
+  min-height: 20px;
 }
 
 form input[type="radio"],
@@ -154,9 +138,8 @@ form input[type="checkbox"] {
   display: inline-block;
   width: auto;
   margin: 10px 6px 0 0;
-  accent-color: var(--accent-dark);
-}
 
+}
 form input[type="submit"],
 form input[type="reset"] {
   width: 200px;
@@ -168,17 +151,16 @@ form input[type="reset"] {
   cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
-
 form input[type="submit"] {
   background:#433a27;
   color: #fff;
-  margin-right: 12px;
+  margin-right: 12px; 
 }
 
 form input[type="submit"]:hover {
   background:rgb(188, 162, 126);
   box-shadow: 0 10px 20px rgba(158, 95, 67, 0.25);
-  transform: translateY(-2px);
+  transform: translateY(-4px);
 }
 
 form input[type="reset"] {
@@ -193,10 +175,8 @@ form input[type="reset"]:hover {
 
 #Breads {
   background: linear-gradient(180deg, rgba(44, 32, 27, 0.98), rgba(55, 40, 34, 0.98));
-  color: var(--cream);
   padding: 20px 18px;
   border-radius:0px;
-  box-shadow: var(--shadow);
 }
 
 .title {
@@ -229,7 +209,7 @@ form input[type="reset"]:hover {
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+  gap: 15px;
   padding: 10px;
   max-width: 1600px;
 }
@@ -239,7 +219,7 @@ form input[type="reset"]:hover {
   border: 1px solid rgba(231, 199, 180, 0.6);
   border-radius: 28px;
   padding: 14px;
-  display: flex;
+  display: flex;  
   height: 100%;
   flex-direction: column;
   overflow: hidden;
@@ -252,11 +232,12 @@ form input[type="reset"]:hover {
   box-shadow: 0 18px 28px rgba(0, 0, 0, 0.15);
 }
 
+
 .card img {
   width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 18px;
+  height: 400px;
+  object-fit:cover;
+  border-radius: 40px;
   background: #e6d9cb;
   filter: saturate(0.92) contrast(1.04) brightness(0.98) sepia(0.06);
   transition: transform 0.35s ease, filter 0.35s ease;
@@ -266,7 +247,6 @@ form input[type="reset"]:hover {
   transform: scale(1.03);
   filter: saturate(1) contrast(1.08) brightness(1);
 }
-
 .card h2 {
   font-size: 1.45rem;
   margin: 14px 0 8px;
@@ -373,7 +353,7 @@ form input[type="reset"]:hover {
   width: 100%;
   height: 100px;
   margin-bottom: 70px;
-  border-radius: 10px;
+  border-radius: 90px;
   background: linear-gradient(to bottom,
     #fff3d6 0, #fff3d6 4px,
     rgba(224,150,60,.95) 8px,
@@ -401,7 +381,7 @@ form input[type="reset"]:hover {
 .who-arrow{
   width: clamp(60px, 7vw, 95px);
   height: clamp(60px, 7vw, 95px);
-  border-radius: 50%;
+  border-radius: 50PX;
   background:#e8c58f;
   color:#1c1a19;
   display: flex;
@@ -416,10 +396,10 @@ form input[type="reset"]:hover {
   max-width: 650px;
 }
 .about-line{
-  width: 4px;
+  width: 23px;
   min-height: 90px;
   background:#e8c58f;
-  border-radius: 4px;
+  border-radius: 10px;
   box-shadow: 0 0 12px rgba(232,197,143,.7);
 }
 .about-info p{
